@@ -1,0 +1,12 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Ignore everything in the pdfs folder except the actual .pdf files (if we want to be strict)
+# but for now, we just let anything in there unless it's an OS file.
